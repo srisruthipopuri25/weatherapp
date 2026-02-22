@@ -2,6 +2,8 @@
 A simple and modern weather application built with React.js and Axios, using the free Open-Meteo API for live weather and geocoding data.
 Users can search for cities, view detailed weather forecasts, and see their recent searches stored in localStorage.
 
+Live : https://weatherapp-meteor.vercel.app/
+
 ## This app is deployed at codesandbox and can be seen working live at:
 https://codesandbox.io/p/sandbox/weather-app-jygp7y
 
